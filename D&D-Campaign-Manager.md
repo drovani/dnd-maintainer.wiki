@@ -1,5 +1,3 @@
-# D&D Campaign Manager
-
 Welcome to the **dnd-maintainer** wiki — the documentation home for a self-hosted D&D 5th Edition campaign management tool.
 
 ## What Is This?
