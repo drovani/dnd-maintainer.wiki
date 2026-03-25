@@ -1,4 +1,4 @@
-> **Parent document**: [[Architecture-Design:-Source-→-Grant-→-Resolver]]  
+> **Parent document**: [[Architecture Design: Source → Grant → Resolver|Architecture-Design:-Source-→-Grant-→-Resolver]]  
 > **Purpose**: Audit of every existing component, hook, and utility that reads from the current character data model, with the migration path.  
 
 ---
