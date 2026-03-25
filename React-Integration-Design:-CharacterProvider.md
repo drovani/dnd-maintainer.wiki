@@ -1,4 +1,4 @@
-> **Parent document**: [[Architecture-Design:-Source-→-Grant-→-Resolver]]  
+> **Parent document**: [[Architecture Design: Source → Grant → Resolver|Architecture-Design:-Source-→-Grant-→-Resolver]]  
 > **Purpose**: Design the React context layer that bridges the relational data model to UI components.  
 
 ---
