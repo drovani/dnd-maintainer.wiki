@@ -1,4 +1,4 @@
-> **Parent document**: [[Architecture Design: Source → Grant → Resolver v4]]  
+> **Parent document**: [[Architecture-Design:-Source-→-Grant-→-Resolver]]  
 > **Purpose**: Zod validation schema for the reconstructed `CharacterBuild`, validation strategy, and error handling.  
 
 ---
