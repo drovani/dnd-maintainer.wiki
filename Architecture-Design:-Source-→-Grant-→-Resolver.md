@@ -37,30 +37,30 @@ This document defines the **Source → Grant → Resolver** architecture: a plug
 └─────────┼────────────────────────────┼──────────────────────────┘
           │                            │
 ┌─────────┴────────────────────────────┴──────────────────────────┐
-│                    useResolvedCharacter Hook                     │
+│                    useResolvedCharacter Hook                    │
 │  useMemo(() => resolveCharacter(input))                         │
 │  - Collects GrantBundles from active Sources                    │
 │  - Passes bundles + choices to Resolver                         │
 │  - Returns ResolvedCharacter + PendingChoices                   │
 └─────────┬────────────────────────────┬──────────────────────────┘
           │                            │
-    ┌─────┴──────┐              ┌──────┴───────┐
-    │  Resolver   │              │ Source Lookup │
-    │  (pure fn)  │◄─────────── │ collectBundles│
-    │  No I/O     │  bundles    │ getRaceSource │
-    │  No state   │             │ getClassSource│
-    └─────┬──────┘              └──────┬───────┘
+    ┌─────┴──────┐              ┌──────┴─────────┐
+    │  Resolver  │              │ Source Lookup  │
+    │  (pure fn) │ ◄─────────── │ collectBundles │
+    │  No I/O    │   bundles    │ getRaceSource  │
+    │  No state  │              │ getClassSource │
+    └─────┬──────┘              └──────┬─────────┘
           │                            │
-          │ reads                       │ reads
+          │ reads                      │ reads
           ▼                            ▼
 ┌──────────────────┐        ┌──────────────────────┐
-│ CharacterBuild   │        │ Static Source Data    │
-│ (DB: JSONB col)  │        │ (TypeScript files)    │
-│ - raceId         │        │ - races.ts            │
-│ - appliedLevels  │        │ - classes.ts          │
-│ - choices        │        │ - backgrounds.ts      │
-│ - baseAbilities  │        │ - feats.ts            │
-│ - feats          │        │ - items.ts            │
+│ CharacterBuild   │        │ Static Source Data   │
+│ (DB: JSONB col)  │        │ (TypeScript files)   │
+│ - raceId         │        │ - races.ts           │
+│ - appliedLevels  │        │ - classes.ts         │
+│ - choices        │        │ - backgrounds.ts     │
+│ - baseAbilities  │        │ - feats.ts           │
+│ - feats          │        │ - items.ts           │
 └──────────────────┘        └──────────────────────┘
 ```
 
