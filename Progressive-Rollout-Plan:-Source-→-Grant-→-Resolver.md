@@ -1,4 +1,4 @@
-> **Parent document**: [[Architecture-Design:-Source-→-Grant-→-Resolver]]  
+> **Parent document**: [[Architecture Design: Source → Grant → Resolver|Architecture-Design:-Source-→-Grant-→-Resolver]]  
 > **Scope**: PHB races, classes (all 20 levels), backgrounds, and feats  
 
 ---
