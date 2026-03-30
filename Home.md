@@ -74,3 +74,5 @@ This wiki is organized into the following sections:
 ---
 
 *This project is in active development (v0.1.0). See the [repository](https://github.com/drovani/dnd-maintainer) for the latest code and issues.*
+
+**Character system rollout**: Phase 0 (skeleton) and Phase 1 (Human Fighter L1 vertical slice) are complete. Phase 2 (Fighter levels 2–5, Champion subclass, level-up/down flow) is in progress. See the [[Progressive Rollout Plan|Progressive-Rollout-Plan:-Source-→-Grant-→-Resolver]] for details.

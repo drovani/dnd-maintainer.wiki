@@ -47,12 +47,12 @@
 
 ### Acceptance Criteria
 
-- [ ] `npm run build` passes with zero type errors
-- [ ] `resolveCharacter({ baseAbilities: DEFAULT, level: 0, bundles: [], choices: {}, hpRolls: [] })` returns a valid `ResolvedCharacter` with sensible defaults
-- [ ] `reconstructBuild()` assembles a `CharacterBuild` from a character record + rows
-- [ ] `collectBundles` with unimplemented sources returns empty array (no crash)
-- [ ] Zod schema validates a minimal build and rejects malformed input
-- [ ] DB migration applies cleanly on `npm run supabase:reset`
+- [x] `npm run build` passes with zero type errors
+- [x] `resolveCharacter({ baseAbilities: DEFAULT, level: 0, bundles: [], choices: {}, hpRolls: [] })` returns a valid `ResolvedCharacter` with sensible defaults
+- [x] `reconstructBuild()` assembles a `CharacterBuild` from a character record + rows
+- [x] `collectBundles` with unimplemented sources returns empty array (no crash)
+- [x] Zod schema validates a minimal build and rejects malformed input
+- [x] DB migration applies cleanly on `npm run supabase:reset`
 
 ### Notes
 
@@ -98,21 +98,21 @@ This phase intentionally does NOT touch UI components. The builder and sheet wil
 
 ### Acceptance Criteria
 
-- [ ] Create Human Fighter → character saved with correct table structure
-- [ ] Character record has: race='human', size='medium', background='soldier'
-- [ ] Sequence 0 row has: base_abilities, ability_method, creation choices
-- [ ] Sequence 1 row has: class_id='fighter', class_level=1, hp_roll=null
-- [ ] Character sheet displays: all 6 ability scores with +1 racial bonus + correct modifiers
-- [ ] Character sheet displays: size 'Medium' (from character record, not resolver)
-- [ ] Character sheet displays: Fighter proficiencies (armor, weapons, saving throws)
-- [ ] Builder presents skill choice (pick 2 from Fighter's list) → choice persists
-- [ ] HP max = 10 (d10 max) + CON modifier
-- [ ] Speed = 30 ft (from Human SpeedGrant)
-- [ ] AC displays armored calculation (10 + DEX mod)
-- [ ] Proficiency bonus = +2 (level 1)
-- [ ] Features list: Fighting Style + Second Wind with "Fighter Level 1" provenance
-- [ ] Character list view works (pre-calculated columns populated)
-- [ ] Resolver tests: Human Fighter L1 with all valid choices → complete ResolvedCharacter
+- [x] Create Human Fighter → character saved with correct table structure
+- [x] Character record has: race='human', size='medium', background='soldier'
+- [x] Sequence 0 row has: base_abilities, ability_method, creation choices
+- [x] Sequence 1 row has: class_id='fighter', class_level=1, hp_roll=null
+- [x] Character sheet displays: all 6 ability scores with +1 racial bonus + correct modifiers
+- [x] Character sheet displays: size 'Medium' (from character record, not resolver)
+- [x] Character sheet displays: Fighter proficiencies (armor, weapons, saving throws)
+- [x] Builder presents skill choice (pick 2 from Fighter's list) → choice persists
+- [x] HP max = 10 (d10 max) + CON modifier
+- [x] Speed = 30 ft (from Human SpeedGrant)
+- [x] AC displays armored calculation (10 + DEX mod)
+- [x] Proficiency bonus = +2 (level 1)
+- [x] Features list: Fighting Style + Second Wind with "Fighter Level 1" provenance
+- [x] Character list view works (pre-calculated columns populated)
+- [x] Resolver tests: Human Fighter L1 with all valid choices → complete ResolvedCharacter
 
 ---
 
@@ -285,7 +285,7 @@ P9: reconstructBuild → resolveCharacter produces same output regardless of row
 
 | Race | Phase | Status |
 |------|-------|--------|
-| Human | 1 | |
+| Human | 1 | Complete |
 | Half-Elf | 3 | |
 | Dragonborn | 5 | |
 | Dwarf (Hill) | 5 | |
@@ -304,7 +304,7 @@ P9: reconstructBuild → resolveCharacter produces same output regardless of row
 
 | Class | Phase | Status |
 |-------|-------|--------|
-| Fighter | 1 | |
+| Fighter | 1 | Complete |
 | Wizard | 4 | |
 | Barbarian | 6 | |
 | Bard | 6 | |
@@ -321,7 +321,7 @@ P9: reconstructBuild → resolveCharacter produces same output regardless of row
 
 | Class | Phase | First Subclass | Status |
 |-------|-------|---------------|--------|
-| Fighter | 2+7 | Champion | |
+| Fighter | 2+7 | Champion | In Progress (L1 complete) |
 | Wizard | 7 | Evocation | |
 | Barbarian | 7 | Berserker | |
 | Bard | 7 | Lore | |
@@ -338,7 +338,7 @@ P9: reconstructBuild → resolveCharacter produces same output regardless of row
 
 | Background | Phase | Status |
 |-----------|-------|--------|
-| Soldier | 1 | |
+| Soldier | 1 | Complete |
 | Acolyte | 8 | |
 | Charlatan | 8 | |
 | Criminal | 8 | |
